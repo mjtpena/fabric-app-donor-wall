@@ -1,0 +1,75 @@
+1
+00:00:03,204 --> 00:00:06,942
+Charity gala spreadsheets let two banks book the same exclusive
+
+2
+00:00:06,942 --> 00:00:10,384
+slot and hide sixty-day overdue invoices until print week.
+
+3
+00:00:10,834 --> 00:00:14,602
+Donor Wall turns every sponsor into an engraved brass
+
+4
+00:00:14,602 --> 00:00:19,294
+plaque tied to live exclusivity, deliverables, and payment ageing.
+
+5
+00:00:20,374 --> 00:00:25,083
+Today surfaces the four issues that need action now: a Platinum Banking
+
+6
+00:00:25,083 --> 00:00:30,124
+overlap, a sixty-one-day overdue invoice, late logos, and the gap to target.
+
+7
+00:00:30,574 --> 00:00:34,506
+Clicking Crescent Energy switches to the Ageing lens, where
+
+8
+00:00:34,506 --> 00:00:38,104
+the overdue plaque has dulled to a green-brown patina.
+
+9
+00:00:38,911 --> 00:00:42,235
+Switching to the Category lens highlights the exclusivity
+
+10
+00:00:42,235 --> 00:00:44,101
+conflict at the top of the wall.
+
+11
+00:00:44,551 --> 00:00:48,577
+View as Owner filters the wall down to a single relationship
+
+12
+00:00:48,577 --> 00:00:52,871
+manager so every owner sees their own plaques and benefit ticks.
+
+13
+00:00:53,684 --> 00:00:56,431
+In the Engraver tool, live rules guard
+
+14
+00:00:56,431 --> 00:00:59,034
+every tier before a pledge is saved.
+
+15
+00:00:59,484 --> 00:01:03,282
+A pledge below the Gold minimum is blocked with the exact dollar
+
+16
+00:01:03,282 --> 00:01:07,554
+gap, while one within ten percent of Platinum triggers an upgrade nudge.
+
+17
+00:01:08,354 --> 00:01:13,027
+In the Receipt Book, each printable receipt deducts the fair value of
+
+18
+00:01:13,027 --> 00:01:17,294
+gala seats from the pledge to show the net tax-deductible gift.
+
+19
+00:01:17,744 --> 00:01:24,094
+Tiers, exclusivity, tables, ageing, and receipts stay in lockstep on Microsoft Fabric.
